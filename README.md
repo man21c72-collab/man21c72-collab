@@ -5,11 +5,11 @@ Founder, CEO & Principal Researcher, ERE LABs by TDS KOREA CO., Ltd., Seoul, Sou
 
 공식 연구포털은 [tdskorea.com](https://tdskorea.com)에서 운영하며, [Google Scholar](https://scholar.google.com/citations?user=FPK6oMIAAAAJ), [ORCID iD (0009-0008-5337-8257)](https://orcid.org/0009-0008-5337-8257), [LinkedIn](https://www.linkedin.com/in/hyeonseung-lee-tdskorea/), [X (@man21c721)](https://x.com/man21c721)을 통해 공개 연구 기록을 동기화하고 있습니다. 학술 및 연구 문의는 `ceo@tdskorea.com`으로 받습니다.
 
-연구실은 관계 기반 수리·시스템 프레임워크(ERE)를 중심으로 복잡계 동역학, 신뢰 가능한 자율 AI 에이전트 권한 제어, 검증 가능한 연구 감사 방법론, 양자소자 진단 프로토콜을 연구합니다. 현재 한국 특허청(KIPO)에 71건의 특허 출원이 진행 중입니다(71 Pending Korean Patent Applications).
+연구실은 관계 기반 수리·시스템 프레임워크(ERE)를 중심으로 복잡계 동역학, 신뢰 가능한 자율 AI 에이전트 권한 제어, 검증 가능한 연구 감사 방법론, 양자소자 진단 프로토콜을 연구합니다. 현재 한국 특허청(KIPO)에 75건의 특허 출원이 진행 중입니다(75 Pending Korean Patent Applications).
 
 ---
 
-## 공식 공개 논문 19편 색인 (Zenodo DOI & Research Portal)
+## 공식 공개 논문 23편 색인 (Zenodo DOI & Research Portal)
 
 ### 1. PG01: 출처 바인딩 권한 제어 및 원자적 실행 예산
 *Provenance-Bound Authorization with Atomic Execution Budgets*
@@ -124,6 +124,30 @@ DOI: https://doi.org/10.5281/zenodo.24615707
 
 50 μK ~ 300 K 범위의 6개 공개 단일비트 란다우어 소거 실험을 통합해 보수적 2-시그마 해상도 하한(±3.2%)을 정립하고, 극저온 양자 플랫폼에서 열적 양자속도한계(C2)와 비마르코프 유한이완 결합(C3)의 관측 가능성을 분리한 메타분석 연구입니다(2026-11-28 · Zenodo Preprint · Target: Physica A, Elsevier).
 DOI: https://doi.org/10.5281/zenodo.24615710
+
+### 20. TDS-TR3: 상용 포획이온 QPU 기생 3체 스칼라 키랄성 널 보정 및 무-트로터 OpenQASM 3.0 반대부호 판별 프로토콜
+*Hardware Null Calibration of Parasitic Three-Body Scalar Chirality on Commercial Trapped-Ion QPUs and a Trotter-Free OpenQASM 3.0 Opposite-Sign Discriminator Protocol*
+
+상용 포획이온 양자컴퓨터(QPU)에서 기생 3체 스칼라 키랄성 잡음 바닥을 정밀 보정하고, 트로터 분해 없이 반대부호 판별을 수행하는 OpenQASM 3.0 진단 프로토콜을 제시한 연구입니다(2026-11-29 · Zenodo Preprint · Target: Quantum Information Processing, Springer Nature).
+DOI: https://doi.org/10.5281/zenodo.24640955
+
+### 21. TDS-TR5: 순수 Lean 4 기반 양자 스핀-그래프 좌절 하한 및 얽힘 창 무의존성 기계 검증 연산자 인증서
+*Zero-Dependency Machine-Checked Operator Certificates for Quantum Spin-Graph Frustration Bounds and Entanglement Windows in Pure Lean 4*
+
+외부 수학 라이브러리 의존성 없이 순수 Lean 4 환경에서 양자 스핀-그래프의 좌절 하한과 얽힘 창을 기계적으로 형식 검증(88/88)하고 오픈소스 인증서로 공개한 연구입니다(2026-11-29 · Zenodo Preprint · MIT Open Source).
+DOI: https://doi.org/10.5281/zenodo.24640957
+
+### 22. TDS-P70-HQC-BFT: 다중 에이전트 AI 시스템의 공통모드 환각 차단을 위한 이종 모델 교차 챌린지 비잔틴 장애 허용 합의
+*HQC-BFT: Heterogeneous-Model Cross-Challenge Byzantine Fault-Tolerant Consensus for Blocking Common-Mode Hallucination in Multi-Agent AI Systems*
+
+서로 다른 AI 모델 간 교차 챌린지와 비잔틴 장애 허용(BFT) 합의를 결합해 다중 에이전트 시스템의 공통모드 환각을 구조적으로 차단하는 아키텍처입니다(2026-11-29 · Zenodo Preprint · Target: Future Generation Computer Systems, Elsevier).
+DOI: https://doi.org/10.5281/zenodo.24640961
+
+### 23. TDS-P71-CS-DBA: 미래참조 누출·생존편향·다중시행 p-해킹·낙폭 변조 방지를 위한 암호화 봉인 결정론적 백테스트 감사
+*CS-DBA: Cryptographically Sealed Deterministic Backtest Auditing Against Look-Ahead Leakage, Survivorship Bias, Multi-Trial P-Hacking, and Drawdown Tampering*
+
+퀀트 및 금융 모델 백테스트에서 발생하는 미래참조 누출, 생존편향, 다중시행 p-해킹 및 최대낙폭 변조를 암호학적 7요소 봉인으로 결정론적 감사하는 RegTech 아키텍처입니다(2026-11-29 · Zenodo Preprint · Target: Decision Support Systems, Elsevier).
+DOI: https://doi.org/10.5281/zenodo.24640966
 
 ---
 
