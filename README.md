@@ -5,11 +5,11 @@ Founder, CEO & Principal Researcher, ERE LABs by TDS KOREA CO., Ltd., Seoul, Sou
 
 공식 연구포털은 [tdskorea.com](https://tdskorea.com)에서 운영하며, [Google Scholar](https://scholar.google.com/citations?user=FPK6oMIAAAAJ), [ORCID iD (0009-0008-5337-8257)](https://orcid.org/0009-0008-5337-8257), [LinkedIn](https://www.linkedin.com/in/hyeonseung-lee-tdskorea/), [X (@man21c721)](https://x.com/man21c721), [Wikidata (Q142309567)](https://www.wikidata.org/entity/Q142309567), [OpenAlex (A5151874791)](https://openalex.org/A5151874791), [alphaXiv](https://www.alphaxiv.org/@hyeonseung-lee)를 통해 공개 연구 기록을 동기화하고 있습니다. 학술 및 연구 문의는 `hyeonseung.lee@tdskorea.com` 또는 `ceo@tdskorea.com`으로 받습니다.
 
-연구실은 관계 기반 수리·시스템 프레임워크(ERE)를 중심으로 복잡계 동역학, 신뢰 가능한 자율 AI 에이전트 권한 제어, 검증 가능한 연구 감사 방법론, 양자소자 진단 프로토콜을 연구합니다. 현재 한국 특허청(KIPO)에 80건의 특허 출원이 진행 중입니다(80 Pending Korean Patent Applications).
+연구실은 관계 기반 수리·시스템 프레임워크(ERE)를 중심으로 복잡계 동역학, 신뢰 가능한 자율 AI 에이전트 권한 제어, 검증 가능한 연구 감사 방법론, 양자소자 진단 프로토콜을 연구합니다. 현재 한국 특허청(KIPO)에 83건의 특허 출원이 진행 중입니다(83 Pending Korean Patent Applications). CERN Zenodo에 37건의 문서 DOI(고유 논문·워킹페이퍼·기술노트 34편)와 12건의 2K 시각화 영상 아카이브 등 총 49건의 영구 DOI를 공개하고 있습니다.
 
 ---
 
-## 공식 공개 논문 23편 색인 (Zenodo DOI & Research Portal)
+## 공식 공개 논문·기술노트 34편 색인 (Zenodo 37 문서 DOI · 총 49 DOI)
 
 ### 1. PG01: 출처 바인딩 권한 제어 및 원자적 실행 예산
 *Provenance-Bound Authorization with Atomic Execution Budgets*
@@ -148,6 +148,83 @@ DOI: https://doi.org/10.5281/zenodo.24640961
 
 퀀트 및 금융 모델 백테스트에서 발생하는 미래참조 누출, 생존편향, 다중시행 p-해킹 및 최대낙폭 변조를 암호학적 7요소 봉인으로 결정론적 감사하는 RegTech 아키텍처입니다(2026-11-29 · Zenodo Preprint · Target: Decision Support Systems, Elsevier).
 DOI: https://doi.org/10.5281/zenodo.24640966
+
+
+### 24. Solar System External Field Effect and Quadrupole Constraint in the Deffayet-Woodard Nonlocal MOND Model
+*Preprint · 2026-12-06*
+
+Deffayet-Woodard 시간 비국소 수정관성 모형에서의 태양계 외부장 효과 및 사중극자 제약 분석 프리프린트입니다(2026-12-06 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.24867777
+
+
+### 25. Solar-System, Composite-Body, and Mixed-Action Constraints on Time-Nonlocal Modified-Inertia MOND
+*Preprint · 2026-12-06*
+
+시간 비국소 수정관성 이론에 대한 태양계·복합체·혼합작용 제약 조건을 정밀 검증한 프리프린트입니다(2026-12-06 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.24867779
+
+
+### 26. Nonlinear Adiabatic Continuation of High-Eccentricity Orbits, Nonlocal Angular-Momentum Conservation, and Precession-Induced Extinction of the Second Acceleration Invariant in Modified-Inertia MOND
+*Preprint · 2026-12-06*
+
+고이심률 궤도의 비선형 단열 연속, 비국소 각운동량 및 궤도 역학 분석 프리프린트입니다(2026-12-06 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.24876320
+
+
+### 27. Nonlinear Unequal-Mass Two-Body Orbits and Galactic External-Field Screening in Time-Nonlocal Modified-Inertia MOND
+*Preprint · 2026-12-07*
+
+비선형 부등질량 이체 궤도 및 은하 외부장 차폐 효과를 다룬 천체역학 프리프린트입니다(2026-12-07 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.24909768
+
+
+### 28. Unbounded Hyperbolic Scattering, Infrared Impulse Regularization, and Logarithmic Angular-Momentum Drift in Time-Nonlocal Modified Inertia
+*Preprint · 2026-12-07*
+
+비속박 쌍곡 산란, 적외 충격량 정규화 및 국소 역학 분석 프리프린트입니다(2026-12-07 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.24914413
+
+
+### 29. Empirical Limits of Single-GPU Quantum-Inspired QUBO Solvers on Toy-RSA Factorization and LLL-Preconditioned Lattice Reduction
+*Preprint · 2026-12-07*
+
+단일 GPU 양자영감 QUBO 솔버의 Toy-RSA 소인수분해 한계를 실측 분석한 프리프린트입니다(2026-12-07 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.24917360
+
+
+### 30. Triangular Lagrange Point Equilibria and Modified Routh Stability Boundaries in Time-Nonlocal Modified Inertia
+*Preprint · 2026-12-07*
+
+삼각 라그랑주 평형점과 수정 Routh 안정성 경계를 해석·수치 검증한 천체역학 프리프린트입니다(2026-12-07 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.24921398
+
+
+### 31. Spectral Auto-Routing QUBO Hybrid Optimization and Hash-Chained Post-Quantum Streaming Authentication Using Official liboqs
+*Working paper · 2026-12-08*
+
+스펙트럼 자동 라우팅 QUBO 하이브리드 최적화와 해시체인 기반 양자내성 아키텍처 워킹페이퍼입니다(2026-12-08 · Zenodo Working paper).
+DOI: https://doi.org/10.5281/zenodo.24961090
+
+
+### 32. Post-Quantum Byzantine Fault-Tolerant Multi-Agent Consensus with TruthGate SHA3-256 Hash Ledger and Thermodynamic Uncertainty Early Warning
+*Working paper · 2026-12-08*
+
+ML-DSA-87 기반 Linear Star PQC-BFT, TruthGate SHA3-256 해시 원장 및 열역학 불확실성 조기경보(TSU-Consensus) 멀티에이전트 합의 워킹페이퍼입니다(2026-12-08 · Zenodo Working paper).
+DOI: https://doi.org/10.5281/zenodo.24961095
+
+
+### 33. Kernel-Dependent Multi-Harmonic Mixing and Orbital-Anisotropy Breaking of the Deep-MOND Virial Relation in Time-Nonlocal Modified Inertia
+*Preprint · 2026-12-08*
+
+커널 의존 다중 고조파 혼합 및 궤도 이방성 깨짐 현상을 분석한 프리프린트입니다(2026-12-08 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.24962904
+
+
+### 34. Single-GPU Three-Dimensional Lattice Protein Folding via QUBO Simulated Bifurcation, Selective Boltzmann Uncertainty Auditing, and Post-Quantum Coordinate Sealing
+*Working paper · 2026-12-08*
+
+단일 GPU 기반 QUBO 모의 분기(Simulated Bifurcation), 선택적 볼츠만 불확실성 감사 및 양자내성 좌표 봉인을 결합한 3차원 격자 단백질 접힘 워킹페이퍼입니다(2026-12-08 · Zenodo Working paper).
+DOI: https://doi.org/10.5281/zenodo.24966327
 
 ---
 
