@@ -5,11 +5,11 @@ Founder, CEO & Principal Researcher, ERE LABs by TDS KOREA CO., Ltd., Seoul, Sou
 
 공식 연구포털은 [tdskorea.com](https://tdskorea.com)에서 운영하며, [Google Scholar](https://scholar.google.com/citations?user=FPK6oMIAAAAJ), [ORCID iD (0009-0008-5337-8257)](https://orcid.org/0009-0008-5337-8257), [LinkedIn](https://www.linkedin.com/in/hyeonseung-lee-tdskorea/), [X (@man21c721)](https://x.com/man21c721), [Wikidata (Q142309567)](https://www.wikidata.org/entity/Q142309567), [OpenAlex (A5151874791)](https://openalex.org/A5151874791), [alphaXiv](https://www.alphaxiv.org/@hyeonseung-lee)를 통해 공개 연구 기록을 동기화하고 있습니다. 학술 및 연구 문의는 `hyeonseung.lee@tdskorea.com` 또는 `ceo@tdskorea.com`으로 받습니다.
 
-연구실은 관계 기반 수리·시스템 프레임워크(ERE)를 중심으로 복잡계 동역학, 신뢰 가능한 자율 AI 에이전트 권한 제어, 검증 가능한 연구 감사 방법론, 양자소자 진단 프로토콜을 연구합니다. 현재 한국 특허청(KIPO)에 83건의 특허 출원이 진행 중입니다(83 Pending Korean Patent Applications). CERN Zenodo에 37건의 문서 DOI(고유 논문·워킹페이퍼·기술노트 34편)와 12건의 2K 시각화 영상 아카이브 등 총 49건의 영구 DOI를 공개하고 있습니다.
+연구실은 관계 기반 수리·시스템 프레임워크(ERE)를 중심으로 복잡계 동역학, 신뢰 가능한 자율 AI 에이전트 권한 제어, 검증 가능한 연구 감사 방법론, 양자소자·에너지 진단 프로토콜 및 계산 바이오 검증 경계를 연구합니다. 현재 한국 특허청(KIPO)에 85건의 특허 출원이 진행 중입니다(85 Pending Korean Patent Applications). CERN Zenodo에 48건의 문서 DOI(고유 논문·워킹페이퍼·기술노트 45편)와 16건의 2K 시각화 영상 아카이브 등 총 64건의 영구 DOI를 공개하고 있습니다.
 
 ---
 
-## 공식 공개 논문·기술노트 34편 색인 (Zenodo 37 문서 DOI · 총 49 DOI)
+## 공식 공개 논문·기술노트 45편 색인 (Zenodo 48 문서 DOI · 총 64 DOI)
 
 ### 1. PG01: 출처 바인딩 권한 제어 및 원자적 실행 예산
 *Provenance-Bound Authorization with Atomic Execution Budgets*
@@ -217,7 +217,7 @@ DOI: https://doi.org/10.5281/zenodo.24961095
 *Preprint · 2026-12-08*
 
 커널 의존 다중 고조파 혼합 및 궤도 이방성 깨짐 현상을 분석한 프리프린트입니다(2026-12-08 · Zenodo Preprint).
-DOI: https://doi.org/10.5281/zenodo.24962904
+DOI: https://doi.org/10.5281/zenodo.24962721
 
 
 ### 34. Single-GPU Three-Dimensional Lattice Protein Folding via QUBO Simulated Bifurcation, Selective Boltzmann Uncertainty Auditing, and Post-Quantum Coordinate Sealing
@@ -225,6 +225,83 @@ DOI: https://doi.org/10.5281/zenodo.24962904
 
 단일 GPU 기반 QUBO 모의 분기(Simulated Bifurcation), 선택적 볼츠만 불확실성 감사 및 양자내성 좌표 봉인을 결합한 3차원 격자 단백질 접힘 워킹페이퍼입니다(2026-12-08 · Zenodo Working paper).
 DOI: https://doi.org/10.5281/zenodo.24966327
+
+
+### 35. Collisionless Kinetic Reduction Factor and Non-Fluid Toomre Stability of Galactic Disks in Time-Nonlocal Modified Inertia
+*Preprint · 2026-12-09*
+
+시간-비국소 수정관성(MI) 은하 원반의 무충돌 운동학적 감쇠 인자와 비유체 Toomre 안정성을 분석한 프리프린트입니다(2026-12-09 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.24989755
+
+
+### 36. Empirical Evaluation of Byzantine Leader View-Change in an 80-Node Post-Quantum BFT Protocol over OS Loopback TCP with C99 Selective-TSU Early Detection
+*Working paper · 2026-12-09*
+
+OS Loopback TCP 기반 80노드 양자내성 BFT 프로토콜의 비잔틴 리더 뷰 체인지와 C99 Selective-TSU 조기 탐지를 실측 평가한 워킹페이퍼입니다(2026-12-09 · Zenodo Working paper).
+DOI: https://doi.org/10.5281/zenodo.24999062
+
+
+### 37. TSU-Triggered Adaptive Leaf Audit and Asynchronous WAN-Throttled 80-Node Post-Quantum BFT over OS Loopback TCP
+*Working paper · 2026-12-09*
+
+TSU 기반 적응형 리프 감사와 비동기 WAN 제한 환경 80노드 양자내성 BFT 합의 프로토콜 워킹페이퍼입니다(2026-12-09 · Zenodo Working paper).
+DOI: https://doi.org/10.5281/zenodo.24999066
+
+
+### 38. Multivariate Correlated TSU with Continuous Cross-Probing and Epoch-Bound Dynamic-Churn 80-Node Post-Quantum BFT over OS Loopback TCP
+*Working paper · 2026-12-09*
+
+다변량 상관 TSU 연속 교차탐지와 에폭 경계 동적 이탈 80노드 양자내성 BFT 프로토콜 워킹페이퍼입니다(2026-12-09 · Zenodo Working paper).
+DOI: https://doi.org/10.5281/zenodo.24999082
+
+
+### 39. Graph-Topology Safety Fallback, Raw Uniform-Bin Boltzmann Scaling at N = 20,000, and 21-Instance QUBO Benchmark with Post-Quantum Telemetry Auditing
+*Working paper · 2026-12-09*
+
+그래프 토폴로지 안전 폴백, N = 20,000 원시 균등구간 볼츠만 스케일링 및 양자내성 텔레메트리 감사 21종 QUBO 벤치마크 워킹페이퍼입니다(2026-12-09 · Zenodo Working paper).
+DOI: https://doi.org/10.5281/zenodo.24999102
+
+
+### 40. Post-Commit Unpredictable-Seed Cross-Audit with Cross-Round EWMA Suspicion and Consecutive Multi-Epoch Churn in an 80-Node Post-Quantum BFT Protocol over OS Loopback TCP
+*Working paper · 2026-12-09*
+
+사후 커밋 예측불가 시드 교차 감사, 라운드 간 EWMA 의심 점수 및 연속 다중 에폭 이탈 80노드 양자내성 BFT 워킹페이퍼입니다(2026-12-09 · Zenodo Working paper).
+DOI: https://doi.org/10.5281/zenodo.24999117
+
+
+### 41. Block-Sparse CSR FP16 Hierarchical Block-Spin QUBO Solver for N = 50,000 Graphs under a 4.0 GB VRAM Budget
+*Working paper · 2026-12-10*
+
+4.0 GB VRAM 예산 아래 N = 50,000 희소 그래프를 풀이하는 블록-희소 CSR FP16 계층 블록-스핀 QUBO 솔버 워킹페이퍼입니다(2026-12-10 · Zenodo Working paper).
+DOI: https://doi.org/10.5281/zenodo.25028124
+
+
+### 42. Three-Dimensional Thin-Disk Curl Corrections and Circular-Velocity and Epicyclic-Frequency Splitting Across the Mixed Modified-Gravity–Modified-Inertia MOND Continuum
+*Preprint · 2026-12-10*
+
+혼합 수정중력–수정관성 MOND 연속체에서 3차원 얇은 원반 컬 보정 및 원궤도 속도·주전원 진동수 분리를 분석한 프리프린트입니다(2026-12-10 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.25028126
+
+
+### 43. Finite-Size Steric Saturation and Non-Greedy Topological Projection in GPU-Simulated Bifurcation Dynamics on Frustrated Lattice Heteropolymers
+*Preprint · 2026-12-10*
+
+좌절 격자 이종고분자에서 GPU 모의 분기 동역학의 유한 크기 입체 포화 및 비탐욕 토폴로지 투영을 분석한 프리프린트입니다(2026-12-10 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.25030653
+
+
+### 44. Exact Clifford Ergotropy, Measurement Speed Limits, and Non-Stabilizerness across an Exceptional Point in Dissipative Spin Clusters
+*Preprint · 2026-12-10*
+
+소산 스핀 클러스터의 예외점(Exceptional Point)에서 정밀 클리포드 에르고트로피, 측정 속도 한계 및 비안정자성을 분석한 프리프린트입니다(2026-12-10 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.25030812
+
+
+### 45. Joint Constraints on Mixed Modified-Gravity--Modified-Inertia MOND from Solar System Cassini Quadrupole Measurements and Wide Binary Orbital Dynamics
+*Preprint · 2026-12-10*
+
+태양계 카시니 사중극자 측정과 광역 쌍성 궤도 동역학을 결합해 혼합 수정중력–수정관성 MOND를 제약한 프리프린트입니다(2026-12-10 · Zenodo Preprint).
+DOI: https://doi.org/10.5281/zenodo.25031147
 
 ---
 
